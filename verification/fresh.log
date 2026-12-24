@@ -1,0 +1,2 @@
+COMMAND ['leanchecker', '-v', '--fresh', 'ControlRoot']
+replaying ControlRoot with --fresh

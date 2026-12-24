@@ -1,0 +1,75 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/VerifyStatement.olean', 'VerifyStatement.lean']
+def GapsVerification.GapsStatement : Prop :=
+∀ (n k : ℕ) (g : Cube n → ℤ),
+  0 < k → IsTrade k g → (∃ x, g x ≠ 0) → twiceVolume g < 2 * 2 ^ k → ∃ j < k, twiceVolume g = 2 * (2 ^ k - 2 ^ j)
+def GapsVerification.IsTrade : {n : ℕ} → ℕ → (Cube n → ℤ) → Prop :=
+fun {n} k g => ∀ (S : Finset (Fin n)) (a : Cube n), S.card < k → ∑ x with ∀ i ∈ S, x i = a i, g x = 0
+def GapsVerification.twiceVolume : {n : ℕ} → (Cube n → ℤ) → ℤ :=
+fun {n} g => ∑ x, |g x|
+theorem GapsVerification.gaps_theorem : GapsStatement :=
+gaps_from_full_differences rm_full_differences
+GapsVerification.gaps_theorem_conditional (hKT : KasamiTokuraStatement) : GapsStatement
+GapsVerification.gaps_from_classical_normal_form (h : KTNormalFormStatement) : GapsStatement
+GapsVerification.gaps_reachability (k j : ℕ) (hk : 0 < k) (hj : j < k) :
+  ∃ n g,
+    IsTrade k g ∧ (∃ x, g x ≠ 0) ∧ (∀ (x : Cube n), g x = 0 ∨ g x = 1 ∨ g x = -1) ∧ twiceVolume g = 2 * (2 ^ k - 2 ^ j)
+GapsVerification.gaps_reachability_constant_weight (k j : ℕ) (hk : 0 < k) (hj : j < k) :
+  ∃ n w G,
+    IsTrade k G ∧
+      (∃ x, G x ≠ 0) ∧
+        (∀ (x : Cube n), G x = 0 ∨ G x = 1 ∨ G x = -1) ∧
+          (∀ (x : Cube n), G x ≠ 0 → {i | x i = true}.card = w) ∧ twiceVolume G = 2 * (2 ^ k - 2 ^ j)
+'GapsVerification.gaps_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_theorem_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_reachability_constant_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+def GapsVerification.KasamiTokuraStatement : Prop :=
+∀ (n k : ℕ) (W : Finset (Cube n)),
+  0 < k →
+    k ≤ n →
+      InRM (n - k) n W →
+        W.Nonempty →
+          W.card < 2 ^ (k + 1) →
+            IsAffinePlane n k W ∨
+              (∃ A B μ,
+                  2 ≤ μ ∧
+                    μ ≤ k ∧
+                      μ ≤ n - k ∧
+                        IsAffinePlane n k A ∧
+                          IsAffinePlane n k B ∧ (A ∩ B).Nonempty ∧ (A ∩ B).card = 2 ^ (k - μ) ∧ W = symmDiff A B) ∨
+                2 ≤ n - k ∧
+                  4 ≤ k ∧
+                    ∃ ν P H,
+                      3 ≤ ν ∧
+                        2 * ν ≤ k + 2 ∧
+                          IsAffinePlane n (k + 2) P ∧
+                            W ⊆ P ∧
+                              W.card = 2 ^ (k + 1) - 2 ^ (k + 1 - ν) ∧
+                                Module.finrank (ZMod 2) ↥H = k + 2 - 2 * ν ∧
+                                  ∀ (u : Cube n), (∀ (x : Cube n), x ∈ W ↔ GapsVerification.flip u x ∈ W) ↔ toZMod u ∈ H
+def GapsVerification.KTNormalFormStatement : Prop :=
+∀ (n k : ℕ) (W : Finset (Cube n)),
+  0 < k →
+    k ≤ n →
+      InRM (n - k) n W →
+        W.Nonempty →
+          W.card < 2 ^ (k + 1) →
+            (∃ b L, Function.Injective ⇑L ∧ ∀ (x : Cube n), x ∈ W ↔ ktImage b L x) ∨
+              (∃ d b L, 2 ≤ d ∧ d ≤ k ∧ d ≤ n - k ∧ Function.Injective ⇑L ∧ ktA b L W) ∨
+                ∃ d b L, 2 ≤ n - k ∧ 3 ≤ d ∧ 2 * d ≤ k + 2 ∧ Function.Injective ⇑L ∧ ktB b L W
+def GapsVerification.ktA : {n d r : ℕ} → KVec n → (KPair d r →ₗ[KBit] KVec n) → Finset (Cube n) → Prop :=
+fun {n d r} b L W => ∀ (x : Cube n), x ∈ W ↔ ∃ p, toZMod x = b + L p ∧ (p.1.1 = 0 ∧ p.1.2 ≠ 0 ∨ p.1.2 = 0 ∧ p.1.1 ≠ 0)
+def GapsVerification.ktB : {n d r : ℕ} → KVec n → (KPair d r →ₗ[KBit] KVec n) → Finset (Cube n) → Prop :=
+fun {n d r} b L W => ∀ (x : Cube n), x ∈ W ↔ ∃ p, toZMod x = b + L p ∧ ktQ p = 1
+def GapsVerification.ktQ : {d r : ℕ} → KPair d r → KBit :=
+fun {d r} p => ∑ i, p.1.1 i * p.1.2 i
+GapsVerification.kasami_tokura : KasamiTokuraStatement
+GapsVerification.kasami_tokura_normal_form : KTNormalFormStatement
+theorem GapsVerification.gaps_via_kasami_tokura : GapsStatement :=
+gaps_theorem_conditional kasami_tokura
+theorem GapsVerification.gaps_via_normal_form : GapsStatement :=
+gaps_from_classical_normal_form kasami_tokura_normal_form
+'GapsVerification.kasami_tokura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kasami_tokura_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_via_kasami_tokura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_via_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
