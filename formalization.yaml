@@ -1,7 +1,7 @@
 version: v0.4
 project:
   name: "Alemetria: Trade Volume Gaps and the Kasami–Tokura Classification"
-  description: "This Lean development formalizes the necessity and equal-block-size attainability parts of the Gaps result, the Kasami–Tokura classification and a coordinate normal form. It also contains alternative proofs of the same Gaps necessity statement."
+  description: "This Lean development formalizes the small-volume necessity result for arbitrary signed integer multiplicities and attainment by simple equal-size blocks, recovering the classical simple-trade spectrum as a special case, as well as the Kasami–Tokura classification and a coordinate normal form. It also contains alternative proofs of the same Gaps necessity statement."
   authors: ["Alisa Vladimirovna Blinkova"]
   responsible_maintainers: ["Alisa Vladimirovna Blinkova"]
   license: Apache-2.0
@@ -19,13 +19,23 @@ sources:
     authors: ["Tadao Kasami", "Nobuki Tokura"]
     doi: "10.1109/TIT.1970.1054545"
     relationship: formalizes
+  - title: "On the gaps of the spectrum of volumes of trades"
+    type: paper
+    authors: ["Denis S. Krotov"]
+    doi: "10.1002/jcd.21592"
+    relationship: background
+  - title: "On the Volumes and Affine Types of Trades"
+    type: paper
+    authors: ["Ebrahim Ghorbani", "Sara Kamali", "Gholamreza B. Khosrovshahi", "Denis S. Krotov"]
+    doi: "10.37236/8367"
+    relationship: background
 automation:
   methods:
     - method: agent
       tool_setup: "Generative models assisted with Lean proof development and technical adaptation; archived verification and present verification are reported separately."
 review:
   status: agent-reviewed
-  notes: "An independent AI reviewer statically compared eighteen definitions and six target signatures against the original CP43 source. The published Lean 4.33.1 version passed clean and fresh machine checks on 2026-12-24. The 4.35.0 port passed a clean Lake build of 42 research modules and three aggregates, a fresh Lean kernel replay (direct exit 0), and local axiom audits. The independent AI reviewer accepted the mathematical statement alignment and source preservation. Local Comparator could not start its sandbox; external Palomar verification and human peer review have not occurred."
+  notes: "An independent AI reviewer statically compared eighteen definitions and six target signatures against the original CP43 source. The published Lean 4.33.1 version passed clean and fresh machine checks on 2026-12-24. The 4.35.0 port passed a clean Lake build of 42 research modules and three aggregates, a fresh Lean kernel replay (direct exit 0), and local axiom audits. The independent AI reviewer accepted the mathematical statement alignment and source preservation. The previous commit passed the official Palomar mechanical verification and nonblocking automated editorial review on 2026-12-24. This revision clarifies the prior literature and the Type B comment only; verification of the revised commit is separate. Neither human peer review nor independently established scientific priority is claimed."
 
 related_formalizations:
   - id: "10.5281/zenodo.25597192"

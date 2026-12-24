@@ -17,7 +17,16 @@ public import Mathlib.Tactic.SplitIfs
 
 @[expose] public section
 
-/-! # Alemetria Gaps and Kasami–Tokura: independent audit target candidate -/
+/-! # Alemetria Gaps and Kasami–Tokura: independent audit target
+
+For `k ≥ 1` and strength `t = k - 1`, the classical simple-trade small-volume spectrum is
+covered by Krotov (2018, DOI 10.1002/jcd.21592), and discussed by Ghorbani,
+Kamali, Khosrovshahi and Krotov (2020, DOI 10.37236/8367). The necessity
+statement here permits arbitrary integer multiplicities; attainment gives
+simple witnesses of common block size. The possible volumes in the simple
+case were already known. The classical Kasami–Tokura classification is
+separated from the CP43 coordinate normal form, as specified below.
+-/
 
 namespace GapsVerification
 open scoped BigOperators
@@ -78,7 +87,9 @@ def KasamiTokuraStatement : Prop :=
       IsAffinePlane n k A ∧ IsAffinePlane n k B ∧
       (A ∩ B).Nonempty ∧ (A ∩ B).card = 2 ^ (k - μ) ∧
       W = symmDiff A B) ∨
-    -- Case 3: Type B (quadratic form of rank 2ν in an affine (k+2)-plane)
+    -- Case 3: Type B (support in an affine (k+2)-plane, exact weight,
+    -- and its full translation-period subspace of dimension k+2−2ν).
+    -- The explicit quadratic representation is stated in kasami_tokura_normal_form.
     (2 ≤ n - k ∧ 4 ≤ k ∧
       ∃ (ν : ℕ) (P : Finset (Cube n))
         (H : Submodule (ZMod 2) (Fin n → ZMod 2)),

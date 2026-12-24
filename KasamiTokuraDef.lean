@@ -11,11 +11,12 @@ This module states the classical Kasami-Tokura theorem for binary Reed-Muller
 codes `RM (n - k) n` of weight `< 2^{k+1}`, in the form used in Section 4.1
 of Blinkova (2026) (and Ghorbani-Kamali-Khosrovshahi-Krotov 2020, Lemma 13).
 
-This is an explicit strengthened interface to the classical classification:
-the type B period-subspace characterization and its dimension remain hypotheses.
-Their derivation from a primary-source normal-form statement has not yet been
-formalized. The coordinate projection is no longer a hypothesis; the main theorem
-uses `affine_plane_exists_inj_proj` separately. This file is a definition, not a proof.
+This file defines the explicit strengthened interface. Its type B branch
+specifies the containing affine plane, exact weight, and full translation-period
+subspace with the stated dimension; it does not itself specify the quadratic
+representation. The theorem `kasami_tokura` in KTInduction proves this interface,
+and `kasami_tokura_normal_form` in KTNormal gives the coordinate normal form.
+The definition itself is not a proof or an added axiom.
 -/
 
 namespace GapsVerification
@@ -32,7 +33,9 @@ def KasamiTokuraStatement : Prop :=
       IsAffinePlane n k A ∧ IsAffinePlane n k B ∧
       (A ∩ B).Nonempty ∧ (A ∩ B).card = 2 ^ (k - μ) ∧
       W = symmDiff A B) ∨
-    -- Case 3: Type B (quadratic form of rank 2ν in an affine (k+2)-plane)
+    -- Case 3: Type B (support in an affine (k+2)-plane, exact weight,
+    -- and its full translation-period subspace of dimension k+2−2ν).
+    -- The explicit quadratic representation is stated in kasami_tokura_normal_form.
     (2 ≤ n - k ∧ 4 ≤ k ∧
       ∃ (ν : ℕ) (P : Finset (Cube n))
         (H : Submodule (ZMod 2) (Fin n → ZMod 2)),
