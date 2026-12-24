@@ -1,7 +1,0 @@
-.lake/
-*.olean
-*.ilean
-*.ir
-__pycache__/
-logs_new/runs/
-v8_logs/terms/raw.txt
