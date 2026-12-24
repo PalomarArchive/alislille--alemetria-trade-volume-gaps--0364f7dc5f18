@@ -1,8 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/RMLift.olean', 'RMLift.lean']
-'GapsVerification.rm_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_overlap_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_both_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_lift_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_strict_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_thin_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.gaps_from_full_differences' depends on axioms: [propext, Classical.choice, Quot.sound]

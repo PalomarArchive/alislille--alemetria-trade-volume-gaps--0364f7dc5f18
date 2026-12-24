@@ -1,2 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/MainTheorem.olean', 'MainTheorem.lean']
-'GapsVerification.gaps_theorem_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTRows.olean', 'KTRows.lean']
-'GapsVerification.kt_shift_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_row_rich' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_plane_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_row_cap' depends on axioms: [propext, Classical.choice, Quot.sound]

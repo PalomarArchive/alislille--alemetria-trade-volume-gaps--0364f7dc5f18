@@ -1,7 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-DwarningAsError=true', '-o', '$REPRO_ROOT/gaps_out/Structure.olean', 'Structure.lean']
-'GapsStructure.period_zero' depends on axioms: [propext]
-'GapsStructure.period_add' does not depend on any axioms
-'GapsStructure.two_proper_subgroups' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsStructure.common_direction_period' depends on axioms: [propext]
-'GapsStructure.mem_add_iff_mem' depends on axioms: [propext]
-'GapsStructure.no_extra_period' depends on axioms: [propext, Classical.choice, Quot.sound]

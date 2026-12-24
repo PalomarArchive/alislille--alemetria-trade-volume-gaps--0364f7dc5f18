@@ -1,6 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTClass.olean', 'KTClass.lean']
-'GapsVerification.kt_overlap_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_diff_code' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_rich_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_extend_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_second_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,4 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTProjection.olean', 'KTProjection.lean']
-'GapsVerification.kt_fixed_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_two_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_halves' depends on axioms: [propext, Classical.choice, Quot.sound]

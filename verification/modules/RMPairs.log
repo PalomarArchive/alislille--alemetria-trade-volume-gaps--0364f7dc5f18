@@ -1,7 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/RMPairs.olean', 'RMPairs.lean']
-'GapsVerification.rm_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_three_code' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_plane_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_plane_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_add_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.rm_double_pow' depends on axioms: [propext, Classical.choice, Quot.sound]

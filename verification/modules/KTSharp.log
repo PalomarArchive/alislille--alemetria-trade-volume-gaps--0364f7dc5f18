@@ -1,6 +1,0 @@
-COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTSharp.olean', 'KTSharp.lean']
-'GapsVerification.kt_period_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_full_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_low_rank_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GapsVerification.kt_rank_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
