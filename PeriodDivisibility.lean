@@ -172,6 +172,7 @@ theorem first_gap {n k : ℕ} {g : Cube n → ℤ}
   have hE_pos : 0 < E := by omega
   have hlt_split : twiceVolume g + 2 * E < 2 * (2 : ℤ) ^ k := by omega
   rcases hMin with ⟨x₀, U, hdimU, hmemW⟩
+  change Module.finrank (ZMod 2) U = k at hdimU
   have hH : ∀ u : Cube n, toZMod u ∈ U →
       OddPeriod u g ∧ ((∀ x, plus u g x = 0) ∨ (∀ x, minus u g x = 0)) := by
     intro u hu

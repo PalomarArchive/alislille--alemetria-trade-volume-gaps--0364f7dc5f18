@@ -169,6 +169,8 @@ theorem typeA_period_group {n k μ : ℕ} {A B : Finset (Cube n)}
   classical
   rcases hA with ⟨x₁, U, hdU, hmemA⟩
   rcases hB with ⟨x₂, V, hdV, hmemB⟩
+  change Module.finrank (ZMod 2) U = k at hdU
+  change Module.finrank (ZMod 2) V = k at hdV
   obtain ⟨x₀, hx₀⟩ := hne
   rw [Finset.mem_inter, hmemA, hmemB] at hx₀
   have hmemA₀ : ∀ x : Cube n, x ∈ A ↔ toZMod x - toZMod x₀ ∈ U := by

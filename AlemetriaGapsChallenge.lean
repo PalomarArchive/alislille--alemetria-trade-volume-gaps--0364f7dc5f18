@@ -50,10 +50,14 @@ def boolToZMod (b : Bool) : ZMod 2 := if b then 1 else 0
 /-- Interpret the coordinates of a cube point in the binary field. -/
 def toZMod {n : ℕ} (x : Cube n) : Fin n → ZMod 2 := fun i => boolToZMod (x i)
 
+/-- Dimension of a linear subspace of the binary coordinate space. -/
+noncomputable def submoduleFinrank (n : ℕ) (H : Submodule (ZMod 2) (Fin n → ZMod 2)) : ℕ :=
+  Module.finrank (ZMod 2) H
+
 /-- Membership in a translate of a binary linear subspace of specified dimension. -/
 def IsAffinePlane (n d : ℕ) (A : Finset (Cube n)) : Prop :=
   ∃ (x₀ : Cube n) (U : Submodule (ZMod 2) (Fin n → ZMod 2)),
-    Module.finrank (ZMod 2) U = d ∧
+    submoduleFinrank n U = d ∧
     ∀ x : Cube n, x ∈ A ↔ toZMod x - toZMod x₀ ∈ U
 
 /-- Membership of a support in the stated binary Reed–Muller code, using the parity form of the degree condition. -/
@@ -81,7 +85,7 @@ def KasamiTokuraStatement : Prop :=
         3 ≤ ν ∧ 2 * ν ≤ k + 2 ∧
         IsAffinePlane n (k + 2) P ∧ W ⊆ P ∧
         W.card = 2 ^ (k + 1) - 2 ^ (k + 1 - ν) ∧
-        Module.finrank (ZMod 2) H = k + 2 - 2 * ν ∧
+        submoduleFinrank n H = k + 2 - 2 * ν ∧
         (∀ u : Cube n, (∀ x : Cube n, x ∈ W ↔ flip u x ∈ W) ↔ toZMod u ∈ H))
 
 /-- The binary field. -/

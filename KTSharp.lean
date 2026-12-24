@@ -131,7 +131,7 @@ theorem kt_low_rank_plane {n k j : ℕ} {W : Finset (Cube n)} (hjk : j+2 ≤ k) 
   by_cases h : ∀ v, 0 < rmOverlap W v
   · have eq := le_antisymm (kt_full_low_rank hjk hk hm hw hd h) hkn
     refine ⟨Finset.univ,⟨fun _ => false,⊤,?_,by simp⟩,Finset.subset_univ _⟩
-    rw [finrank_top,Module.finrank_fin_fun,eq]
+    rw [submoduleFinrank,finrank_top,Module.finrank_fin_fun,eq]
   push Not at h
   obtain ⟨u,hu⟩ := h
   have hz := Nat.eq_zero_of_le_zero hu

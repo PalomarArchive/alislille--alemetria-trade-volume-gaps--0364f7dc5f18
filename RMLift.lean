@@ -56,6 +56,7 @@ lemma rm_lift_plane (hk : k < n) (hm : InRM (n-k) n W)
     rw [affine_plane_card hp,Fintype.card_fun,Fintype.card_fin,Fintype.card_bool] at hc
     exact (Nat.pow_le_pow_iff_right (by decide : 1 < 2)).mp hc
   obtain ⟨a,U,hd,ha⟩ := hp
+  change Module.finrank (ZMod 2) U = k + 3 at hd
   have hno := (rm_pos_iff W u).not.mp (by omega)
   have hw : W ⊆ P := fun x hx => hs (Finset.mem_symmDiff.mpr
     (Or.inl ⟨hx,fun e => hno ⟨x,hx,(rmShift_mem _ _ _).mp e⟩⟩))
@@ -207,7 +208,7 @@ theorem rm_thin_induction (H : RMFullDifferences) (n k j : ℕ) (W : Finset (Cub
   by_cases h : ∀ v, 0 < rmOverlap W v
   · have eq := le_antisymm (H n k j W hj hjk hk hm hw hd h) hkn
     refine ⟨Finset.univ,⟨fun _ => false,⊤,?_,by simp⟩,Finset.subset_univ _⟩
-    rw [finrank_top,Module.finrank_fin_fun,eq]
+    rw [submoduleFinrank,finrank_top,Module.finrank_fin_fun,eq]
   push Not at h
   obtain ⟨u,hu⟩ := h
   have hz := Nat.eq_zero_of_le_zero hu

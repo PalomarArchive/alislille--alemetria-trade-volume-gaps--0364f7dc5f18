@@ -146,6 +146,7 @@ theorem rm_flat_period_rank {j : ℕ} (hkn : k+2 ≤ n) (hm : InRM (n-k) n W)
     have : 0 < (2:ℕ)^(j+1) := by positivity
     omega
   obtain ⟨a,U,hd,ha⟩ := hp
+  change Module.finrank (ZMod 2) U = k + 2 at hd
   let H := rmPeriods W
   have hsub : rmDirs H ⊆ rmDirs U := by
     intro u hu

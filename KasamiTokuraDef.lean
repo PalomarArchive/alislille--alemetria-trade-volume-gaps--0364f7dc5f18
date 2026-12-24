@@ -39,7 +39,7 @@ def KasamiTokuraStatement : Prop :=
         3 ≤ ν ∧ 2 * ν ≤ k + 2 ∧
         IsAffinePlane n (k + 2) P ∧ W ⊆ P ∧
         W.card = 2 ^ (k + 1) - 2 ^ (k + 1 - ν) ∧
-        Module.finrank (ZMod 2) H = k + 2 - 2 * ν ∧
+        submoduleFinrank n H = k + 2 - 2 * ν ∧
         (∀ u : Cube n, (∀ x : Cube n, x ∈ W ↔ flip u x ∈ W) ↔ toZMod u ∈ H))
 
 end GapsVerification

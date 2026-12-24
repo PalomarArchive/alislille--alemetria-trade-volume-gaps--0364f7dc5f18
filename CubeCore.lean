@@ -67,9 +67,13 @@ end ZModEquiv
 
 section AffinePlanes
 
+/-- Dimension of a linear subspace of the binary coordinate space. -/
+noncomputable def submoduleFinrank (n : ℕ) (H : Submodule (ZMod 2) (Fin n → ZMod 2)) : ℕ :=
+  Module.finrank (ZMod 2) H
+
 def IsAffinePlane (n d : ℕ) (A : Finset (Cube n)) : Prop :=
   ∃ (x₀ : Cube n) (U : Submodule (ZMod 2) (Fin n → ZMod 2)),
-    Module.finrank (ZMod 2) U = d ∧
+    submoduleFinrank n U = d ∧
     ∀ x : Cube n, x ∈ A ↔ toZMod x - toZMod x₀ ∈ U
 
 def support {n : ℕ} (g : Cube n → ℤ) : Finset (Cube n) :=
@@ -89,6 +93,7 @@ lemma mem_oddSupport {n : ℕ} {g : Cube n → ℤ} {x : Cube n} :
 lemma affine_plane_card {n d : ℕ} {A : Finset (Cube n)} (hA : IsAffinePlane n d A) :
     A.card = 2 ^ d := by
   rcases hA with ⟨x₀, U, hdim, hmem⟩
+  change Module.finrank (ZMod 2) U = d at hdim
   classical
   letI : Fintype U := Fintype.ofFinite U
   have hcardU : Fintype.card U = 2 ^ d := by
