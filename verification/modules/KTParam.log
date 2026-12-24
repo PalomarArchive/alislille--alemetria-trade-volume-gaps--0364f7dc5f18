@@ -1,0 +1,6 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTParam.olean', 'KTParam.lean']
+'GapsVerification.kt_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_minimum_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_param_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_A_coords' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/RMRestrict.olean', 'RMRestrict.lean']
+RMRestrict.lean:38:37: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [boolToZMod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RMRestrict.lean:77:17: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [and_left_comm, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GapsVerification.anf_linear_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rmDrop_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_empty_slice' depends on axioms: [propext, Classical.choice, Quot.sound]

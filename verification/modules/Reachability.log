@@ -1,0 +1,93 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/Reachability.olean', 'Reachability.lean']
+Reachability.lean:8:29: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Reachability.lean:289:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Reachability.lean:317:50: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:319:71: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:317:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Reachability.lean:317:35: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Reachability.lean:317:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Reachability.lean:355:78: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [i]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:358:82: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [i]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:365:15: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, h2, show (2 * i.1 + 1) / 2 = i.1 by omega, show (2 * i.1) / 2 = i.1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:428:80: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [i]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:431:84: warning: This simp argument is unused:
+  Fin.val_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [i]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:440:17: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [y, h2, show (2 * i.1 + 1) / 2 = i.1 by omega, show (2 * i.1) / 2 = i.1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Reachability.lean:485:21: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'GapsVerification.parityCubeTrade_is_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.is_trade_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_reachability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.constWeightLift_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.constWeightLift_twiceVolume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.constWeightLift_is_trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_reachability_constant_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

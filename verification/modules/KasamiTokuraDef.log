@@ -1,0 +1,1 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KasamiTokuraDef.olean', 'KasamiTokuraDef.lean']

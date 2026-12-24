@@ -1,0 +1,4 @@
+COMMAND ['lean', '-j1', '-M6500', '-DwarningAsError=true', '-o', '$REPRO_ROOT/gaps_out/Decision.olean', 'Decision.lean']
+'Observations.decision_criterion' depends on axioms: [Classical.choice]
+'Observations.transfer' depends on axioms: [Classical.choice]
+'Observations.converse' depends on axioms: [Classical.choice]

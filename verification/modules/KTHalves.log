@@ -1,0 +1,6 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTHalves.olean', 'KTHalves.lean']
+'GapsVerification.kt_labels_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_labels_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_half_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_half_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_half_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]

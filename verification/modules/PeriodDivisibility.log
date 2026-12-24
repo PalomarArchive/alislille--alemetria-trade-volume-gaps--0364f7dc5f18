@@ -1,0 +1,86 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/PeriodDivisibility.olean', 'PeriodDivisibility.lean']
+PeriodDivisibility.lean:31:26: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PeriodDivisibility.lean:60:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:140:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:137:5: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PeriodDivisibility.lean:251:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:474:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:575:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:641:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+PeriodDivisibility.lean:424:18: warning: Variable name `hkn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hkn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PeriodDivisibility.lean:427:5: warning: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PeriodDivisibility.lean:533:30: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Finset.sum_const]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GapsVerification.twiceVolume_eq_odd_plus_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.oddPeriod_of_oddSupport_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.split_exact_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.period_split_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.excess_flip_eq_of_split_zero' depends on axioms: [propext, Quot.sound]
+'GapsVerification.period_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.first_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.oddSupport_add_of_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.typeA_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.typeA_excess_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.typeB_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]

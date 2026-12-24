@@ -1,0 +1,4 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/RMFinish.olean', 'RMFinish.lean']
+'GapsVerification.rm_full_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_thin_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/GapsBinary.olean', 'GapsBinary.lean']
+'GapsVerification.odd_weight_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_no_repeats' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_split_nonminimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_large_period' depends on axioms: [propext, Classical.choice, Quot.sound]

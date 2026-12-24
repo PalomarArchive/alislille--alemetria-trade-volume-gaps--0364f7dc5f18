@@ -1,0 +1,17 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTCounting.olean', 'KTCounting.lean']
+KTCounting.lean:9:6: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+KTCounting.lean:11:0: warning: automatically included section variable(s) unused in theorem `GapsVerification.kt_partition`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'GapsVerification.kt_dirs_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_outside' depends on axioms: [propext, Classical.choice, Quot.sound]

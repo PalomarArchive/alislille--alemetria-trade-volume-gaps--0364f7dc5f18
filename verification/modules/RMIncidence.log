@@ -1,0 +1,7 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/RMIncidence.olean', 'RMIncidence.lean']
+'GapsVerification.rm_common_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_span_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_global_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_other_label' depends on axioms: [propext, Classical.choice, Quot.sound]

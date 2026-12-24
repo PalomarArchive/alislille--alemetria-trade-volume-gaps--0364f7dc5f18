@@ -1,0 +1,17 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTNormal.olean', 'KTNormal.lean']
+KTNormal.lean:85:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'GapsVerification.kt_point_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_indicator_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_point_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_point_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_flat_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_flat_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kasami_tokura_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_via_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/GapsReduction.olean', 'GapsReduction.lean']
+'GapsVerification.rm_thin_of_kt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.rm_thin_of_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_flat_nonminimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_by_odd_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_from_thin_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_flat' depends on axioms: [propext, Classical.choice, Quot.sound]

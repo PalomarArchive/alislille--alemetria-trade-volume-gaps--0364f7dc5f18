@@ -1,0 +1,82 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/ReedMuller.olean', 'ReedMuller.lean']
+ReedMuller.lean:111:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:143:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:260:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:271:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:297:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:265:48: warning: Variable name `hrm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hrm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ReedMuller.lean:400:14: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fintype.card_bool]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ReedMuller.lean:516:27: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+ReedMuller.lean:508:74: warning: This simp argument is unused:
+  hij
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_single, bitSign, hij.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ReedMuller.lean:510:79: warning: This simp argument is unused:
+  hij.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e_single, bitSign, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'GapsVerification.typeA_period_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.deg_le_two_sum_sq_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.oddSupport_in_RM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.oddSupport_card_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.exists_two_witnesses_in_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_le_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_support_card_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.walsh_deg_cubic_le' depends on axioms: [propext, Classical.choice, Quot.sound]

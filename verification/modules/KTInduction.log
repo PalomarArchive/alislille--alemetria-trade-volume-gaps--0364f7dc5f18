@@ -1,0 +1,7 @@
+COMMAND ['lean', '-j1', '-M6500', '-o', '$REPRO_ROOT/gaps_out/KTInduction.olean', 'KTInduction.lean']
+'GapsVerification.kt_two_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_separating_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kt_typeA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.kasami_tokura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.gaps_via_kasami_tokura' depends on axioms: [propext, Classical.choice, Quot.sound]

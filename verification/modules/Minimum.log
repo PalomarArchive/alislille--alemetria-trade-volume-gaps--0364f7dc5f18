@@ -1,0 +1,8 @@
+COMMAND ['lean', '-j1', '-M6500', '-DwarningAsError=true', '-o', '$REPRO_ROOT/gaps_out/Minimum.olean', 'Minimum.lean']
+'GapsVerification.odd_support_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.square_residue' depends on axioms: [propext, Quot.sound]
+'GapsVerification.sum_square_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.trade_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.trade_two_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.mass_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapsVerification.trade_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
