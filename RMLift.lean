@@ -1,4 +1,8 @@
-import RMGeometry
+module
+
+public import RMGeometry
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k : ℕ} {W : Finset (Cube n)} {u : Cube n}

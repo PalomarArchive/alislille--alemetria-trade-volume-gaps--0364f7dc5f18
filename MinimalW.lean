@@ -1,5 +1,9 @@
-import PeriodDivisibility
-import Mathlib.LinearAlgebra.Dimension.Finrank
+module
+
+public import PeriodDivisibility
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+
+@[expose] public section
 
 /-!
 # Minimal Odd Support (Section 8)

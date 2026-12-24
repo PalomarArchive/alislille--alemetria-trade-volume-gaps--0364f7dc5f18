@@ -1,4 +1,8 @@
-import KTCoordinates
+module
+
+public import KTCoordinates
+
+@[expose] public section
 
 namespace GapsVerification
 section

@@ -1,4 +1,8 @@
-import KasamiTokuraDef
+module
+
+public import KasamiTokuraDef
+
+@[expose] public section
 
 /-!
 # Stage B Foundation: F₂-Algebraic Normal Form and Weight Lower Bound

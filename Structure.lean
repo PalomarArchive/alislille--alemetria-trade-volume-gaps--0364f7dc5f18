@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Group.Subgroup.Basic
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Algebra.Group.Subgroup.Basic
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 namespace GapsStructure
 variable {G : Type*} [AddCommGroup G]
 

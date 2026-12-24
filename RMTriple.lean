@@ -1,4 +1,8 @@
-import RMPairs
+module
+
+public import RMPairs
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k p l d : ℕ} {W : Finset (Cube n)}

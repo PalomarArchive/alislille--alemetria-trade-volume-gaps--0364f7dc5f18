@@ -1,4 +1,8 @@
-import Period
+module
+
+public import Period
+
+@[expose] public section
 
 namespace GapsVerification
 

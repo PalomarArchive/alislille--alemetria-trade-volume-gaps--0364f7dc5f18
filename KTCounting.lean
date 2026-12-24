@@ -1,4 +1,8 @@
-import KTProjection
+module
+
+public import KTProjection
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n l j p : ℕ} {α : Type} [DecidableEq α]

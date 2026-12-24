@@ -1,4 +1,8 @@
-import KTBridge
+module
+
+public import KTBridge
+
+@[expose] public section
 
 namespace GapsVerification
 

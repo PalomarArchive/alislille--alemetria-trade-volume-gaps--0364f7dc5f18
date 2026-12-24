@@ -1,4 +1,8 @@
-import KTCounting
+module
+
+public import KTCounting
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k j p : ℕ} {W Y : Finset (Cube n)} {a : RMVec n}

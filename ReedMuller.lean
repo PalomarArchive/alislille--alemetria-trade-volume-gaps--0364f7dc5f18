@@ -1,5 +1,9 @@
-import CubeCore
-import Structure
+module
+
+public import CubeCore
+public import Structure
+
+@[expose] public section
 
 /-!
 # Reed-Muller Codes, Type A Period Group (Lemma 5), and Sum-of-Squares Divisibility (Lemma 7)

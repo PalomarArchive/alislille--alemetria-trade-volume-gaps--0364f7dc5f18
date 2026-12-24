@@ -1,4 +1,8 @@
-import RMLift
+module
+
+public import RMLift
+
+@[expose] public section
 namespace GapsVerification
 lemma rm_max_layer {α : Type} [DecidableEq α] (S : Finset α) (f : α → ℕ)
     (L T : ℕ) (hn : S.Nonempty) (hc : S.card+1 = T)

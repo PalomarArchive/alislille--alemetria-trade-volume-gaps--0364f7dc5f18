@@ -1,4 +1,8 @@
-import RMFull
+module
+
+public import RMFull
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k p l d : ℕ} {W A B : Finset (Cube n)}

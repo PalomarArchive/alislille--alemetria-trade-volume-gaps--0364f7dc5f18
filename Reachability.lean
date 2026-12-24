@@ -1,4 +1,8 @@
-import CubeCore
+module
+
+public import CubeCore
+
+@[expose] public section
 
 namespace GapsVerification
 open scoped BigOperators

@@ -1,4 +1,8 @@
-import KasamiTokuraBase
+module
+
+public import KasamiTokuraBase
+
+@[expose] public section
 
 namespace GapsVerification
 

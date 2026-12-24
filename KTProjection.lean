@@ -1,4 +1,8 @@
-import KTThree
+module
+
+public import KTThree
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n l k j p : ℕ} {W : Finset (Cube n)} {a : RMVec n}

@@ -1,4 +1,8 @@
-import KTClass
+module
+
+public import KTClass
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n l j : ℕ} {W A B R P : Finset (Cube n)}

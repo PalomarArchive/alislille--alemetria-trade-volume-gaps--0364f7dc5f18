@@ -1,4 +1,8 @@
-import MainTheorem
+module
+
+public import MainTheorem
+
+@[expose] public section
 
 namespace GapsVerification
 

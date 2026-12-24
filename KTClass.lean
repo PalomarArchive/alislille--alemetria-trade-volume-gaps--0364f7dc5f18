@@ -1,4 +1,8 @@
-import KTSharp
+module
+
+public import KTSharp
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k j m : ℕ} {W A B : Finset (Cube n)}

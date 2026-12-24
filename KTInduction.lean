@@ -1,4 +1,8 @@
-import KTHalves
+module
+
+public import KTHalves
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k j p d : ℕ} {W Y : Finset (Cube n)} {a : RMVec n}

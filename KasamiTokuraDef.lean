@@ -1,4 +1,8 @@
-import ReedMuller
+module
+
+public import ReedMuller
+
+@[expose] public section
 
 /-!
 # Classical Kasami-Tokura Classification Statement (Stage A Interface)

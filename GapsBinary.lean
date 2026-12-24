@@ -1,5 +1,9 @@
-import MainTheorem
-import RMWeights
+module
+
+public import MainTheorem
+public import RMWeights
+
+@[expose] public section
 
 namespace GapsVerification
 

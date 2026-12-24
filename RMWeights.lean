@@ -1,4 +1,8 @@
-import RMRestrict
+module
+
+public import RMRestrict
+
+@[expose] public section
 
 namespace GapsVerification
 

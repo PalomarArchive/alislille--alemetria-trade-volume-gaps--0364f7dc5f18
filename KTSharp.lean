@@ -1,4 +1,8 @@
-import RMIncidence
+module
+
+public import RMIncidence
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k j p : ℕ} {W : Finset (Cube n)} {a : RMVec n}

@@ -1,4 +1,8 @@
-import KTPolar
+module
+
+public import KTPolar
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k : ℕ} {W P : Finset (Cube n)}

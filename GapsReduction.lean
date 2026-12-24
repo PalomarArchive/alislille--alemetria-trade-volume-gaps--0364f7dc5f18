@@ -1,6 +1,10 @@
-import GapsBinary
-import RMFlat
-import KTBridge
+module
+
+public import GapsBinary
+public import RMFlat
+public import KTBridge
+
+@[expose] public section
 
 namespace GapsVerification
 

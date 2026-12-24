@@ -1,4 +1,8 @@
-import KTInduction
+module
+
+public import KTInduction
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k d r : ℕ} {U V H : Submodule KBit (KVec n)} {W A B : Finset (Cube n)}

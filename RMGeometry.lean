@@ -1,4 +1,8 @@
-import GapsReduction
+module
+
+public import GapsReduction
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n k : ℕ} {W : Finset (Cube n)} {u : Cube n}

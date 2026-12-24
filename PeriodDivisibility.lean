@@ -1,5 +1,9 @@
-import RMGap
-import Affine
+module
+
+public import RMGap
+public import Affine
+
+@[expose] public section
 
 /-!
 # Period Divisibility (Lemma 3), First Gap (Lemma 4), Type A (Theorem 6), and Type B (Lemma 8, Theorem 9)

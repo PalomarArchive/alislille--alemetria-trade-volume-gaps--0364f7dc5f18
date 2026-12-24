@@ -1,5 +1,9 @@
-import Gaps
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Gaps
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 namespace GapsVerification
 variable {n k : ℕ}

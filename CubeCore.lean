@@ -1,9 +1,13 @@
-import Minimum
-import Mathlib.Data.ZMod.Basic
-import Mathlib.LinearAlgebra.Dimension.Finrank
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.Tactic
-import Mathlib.Data.Finset.Powerset
+module
+
+public import Minimum
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.Tactic
+public import Mathlib.Data.Finset.Powerset
+
+@[expose] public section
 
 /-!
 # Affine Geometry on the Binary Cube and Minimal Trade Structure (Lemma 2)

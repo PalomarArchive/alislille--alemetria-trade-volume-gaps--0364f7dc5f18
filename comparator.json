@@ -1,0 +1,17 @@
+{
+  "challenge_module": "AlemetriaGapsChallenge",
+  "solution_module": "AlemetriaGapsSolution",
+  "theorem_names": [
+    "GapsVerification.gaps_theorem",
+    "GapsVerification.gaps_reachability_constant_weight",
+    "GapsVerification.kasami_tokura",
+    "GapsVerification.kasami_tokura_normal_form",
+    "GapsVerification.gaps_via_kasami_tokura",
+    "GapsVerification.gaps_via_normal_form"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

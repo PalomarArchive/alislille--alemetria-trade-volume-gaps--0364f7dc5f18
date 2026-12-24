@@ -1,4 +1,8 @@
-import KTMinimum
+module
+
+public import KTMinimum
+
+@[expose] public section
 
 namespace GapsVerification
 

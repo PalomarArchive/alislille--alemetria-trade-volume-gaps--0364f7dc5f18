@@ -1,4 +1,8 @@
-import RMTriple
+module
+
+public import RMTriple
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {n l k p : ℕ} {W : Finset (Cube n)}

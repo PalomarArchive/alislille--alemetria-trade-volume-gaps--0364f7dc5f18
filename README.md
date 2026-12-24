@@ -1,36 +1,26 @@
-# Alemetria: Trade Volume Gaps
-Research by A. V. Blinkova: *О гипотезе о пробелах в спектре объёмов комбинаторных обменов с повторяющимися блоками* (preprint dated 13 December 2026; version dated 14 December 2026; DOI recorded in the supplied preprint: 10.5281/zenodo.25166650).
+# Gaps and the Kasami–Tokura classification in Lean
 
-The repository contains 42 source modules with 276 audited theorem and lemma declarations. Its central theorem establishes the exact volume spectrum below the threshold for nonzero integer-valued trades on a binary cube (Theorem 1 of the associated preprint). The project includes the two reachability constructions (including constant block size), the classical Kasami–Tokura classification, its coordinate normal form, and alternative proofs of the Gaps statement. The classification is a formalization of the known classical result.
+**Locally machine-checked Palomar candidate. Not yet submitted to or verified by Palomar.**
 
-Key declarations:
-- `GapsVerification.gaps_theorem : GapsStatement` (unconditional)
-- `GapsVerification.gaps_reachability`, `GapsVerification.gaps_reachability_constant_weight`
-- `GapsVerification.kasami_tokura`, `GapsVerification.kasami_tokura_normal_form`
-- `GapsVerification.gaps_via_kasami_tokura`, `GapsVerification.gaps_via_normal_form`
+This repository is a technical adaptation of the CP43 Lean development accompanying the Alemetria research programme by Alisa Vladimirovna Blinkova. The underlying Gaps manuscript is [DOI 10.5281/zenodo.25166650](https://doi.org/10.5281/zenodo.25166650). The manuscript states both the restriction on volumes and existence at each allowed volume, including with fixed block size.
 
-The mathematical statements and proof files are preserved from the checked source release. In Lean, `twiceVolume` is twice the preprint's volume, and `IsTrade` is its zero-projection condition. `VerifyStatement.lean` checks the expanded statement without hiding its defining conditions behind project notation.
+| Declaration (namespace `GapsVerification`) | Intended public account |
+| --- | --- |
+| `gaps_theorem` | Necessity in Theorem 1 of the Gaps manuscript |
+| `gaps_reachability_constant_weight` | Attainment by equal-size blocks, also in Theorem 1 |
+| `kasami_tokura` | CP43 structural interface for the classical Kasami–Tokura classification, including the type-B period subspace and its dimension |
+| `kasami_tokura_normal_form` | CP43 coordinate normal form for supports, not a verbatim edition of the original polynomial theorem |
+| `gaps_via_kasami_tokura` | Alternative proof of the same Gaps necessity statement |
+| `gaps_via_normal_form` | Alternative proof of that statement through the normal form |
 
-## Reproduction
-Use Lean 4.33.1 with the exact Mathlib revision 0df444a360eaa60ab8c11dca51a86af692955474 and the eight pinned transitive packages in lake-manifest.json. Do not update dependencies. See README_RU.md and the verification folder.
-On a suitable Linux environment with Lean, Lake, leanchecker, Python 3 and access to the pinned dependencies:
-```sh
-sha256sum -c SHA256SUMS
-lake exe cache get
-python3 verify_versions.py
-bash check.sh full
-python3 audit_project.py
-```
-For a provisioned, pinned Mathlib environment, the sequential command is:
+The historical classification is due to T. Kasami and N. Tokura, “On the weight structure of Reed-Muller codes,” *IEEE Transactions on Information Theory* 16(6), 752–759 (1970), [DOI 10.1109/TIT.1970.1054545](https://doi.org/10.1109/TIT.1970.1054545). It is not attributed to the author of the Gaps manuscript. The two alternative proofs are not new theorem statements. No claim of independently verified novelty is made here.
 
-```sh
-python3 verify_control.py --mathlib-root /path/to/mathlib4 --out /path/to/new-output
-```
+The original manuscript and research direction are credited to Alisa Vladimirovna Blinkova. Generative AI was used in the proof development, Lean formalization and technical preparation. The attribution of individual contributions remains under review against the project records. Machine verification is distinct from authorship and from assessment of novelty.
 
-The latest control run uses direct Lean commands in an empty project object directory, with the exact pinned Mathlib cache, and sequential rather than simultaneous kernel checks. On 24 December 2026, all 42 target modules compiled successfully, all 276 axiom reports passed, and the full leanchecker --fresh check completed with exit code 0. See verification/CONTROL_RU.md and verification/status.tsv.
-The verification log records the compilation, axiom audit and proof-term check.
+## Reproduction status
 
-Developed within the Alemetria research programme. Mathematical research: A. V. Blinkova. The Lean formalization was developed with AI assistance.
+The candidate uses Lean 4.35.0 and the canonical Mathlib release of the same version. The exact dependencies are pinned in the committed `lake-manifest.json`. The original verified Lean 4.33.1 release is preserved at [DOI 10.5281/zenodo.25597192](https://doi.org/10.5281/zenodo.25597192). This adaptation completed a clean Lake build of all 42 research modules and three aggregate modules on Lean 4.35.0, followed by a fresh Lean kernel replay of `AlemetriaGapsReplayAll` (direct exit 0, 455.495 seconds, 2026-12-24). The audit of 276 named declarations and seven principal declarations reported only the standard permitted axioms. The original CP43 logs are historical evidence. The software licence is Apache-2.0; it does not license the cited manuscript.
 
-## License
-The code in this repository is licensed under Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The associated preprint and unpublished research corpus are not covered by this license.
+The selected six statements use `AlemetriaGapsChallenge` and `AlemetriaGapsSolution`. The selection is not a full-corpus check: the Solution entry point imports 40 of the 42 project modules transitively. Separately, `AlemetriaGapsReplayAll` imports the full corpus, including `Decision` and `KTHull`. On an isolated, correctly provisioned machine, the intended local corpus checks are `lake build AlemetriaGapsReplayAll` and `lake env leanchecker --fresh AlemetriaGapsReplayAll`. Report these checks separately from the external registry report.
+
+`comparator.json` selects six declarations. The local Comparator execution could not reach comparison because the required sandbox was unavailable; isolation was not disabled. The Palomar verifier must still perform its own checks. No adaptation files have been submitted to or published in Palomar.

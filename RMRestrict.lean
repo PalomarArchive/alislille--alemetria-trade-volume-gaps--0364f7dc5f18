@@ -1,4 +1,8 @@
-import RMGap
+module
+
+public import RMGap
+
+@[expose] public section
 
 namespace GapsVerification
 

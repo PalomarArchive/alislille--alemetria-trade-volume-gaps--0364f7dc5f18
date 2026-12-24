@@ -1,8 +1,12 @@
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.Group.Abs
-import Mathlib.Algebra.Order.Group.Int
-import Mathlib.Tactic.SplitIfs
+module
+
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.Group.Abs
+public import Mathlib.Algebra.Order.Group.Int
+public import Mathlib.Tactic.SplitIfs
+
+@[expose] public section
 
 namespace GapsVerification
 open scoped BigOperators

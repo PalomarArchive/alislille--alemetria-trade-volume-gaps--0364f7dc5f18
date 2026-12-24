@@ -1,5 +1,9 @@
-import MinimalW
-import Reachability
+module
+
+public import MinimalW
+public import Reachability
+
+@[expose] public section
 
 namespace GapsVerification
 open scoped BigOperators

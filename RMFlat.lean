@@ -1,4 +1,8 @@
-import RMWeights
+module
+
+public import RMWeights
+
+@[expose] public section
 
 namespace GapsVerification
 section

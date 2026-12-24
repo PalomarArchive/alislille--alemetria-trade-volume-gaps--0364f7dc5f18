@@ -1,4 +1,8 @@
-import KTParam
+module
+
+public import KTParam
+
+@[expose] public section
 namespace GapsVerification
 section
 variable {V : Type} [AddCommGroup V] [Module KBit V]

@@ -1,4 +1,8 @@
-import KTSharp
+module
+
+public import KTSharp
+
+@[expose] public section
 namespace GapsVerification
 
 theorem rm_full_differences : RMFullDifferences := by
