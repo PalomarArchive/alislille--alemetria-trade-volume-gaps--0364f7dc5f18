@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this formalization and the associated mathematical preprint."
+title: "Alemetria: Trade Volume Gaps"
+type: software
+authors:
+  - family-names: Blinkova
+    given-names: Alisa Vladimirovna
+version: "0.1.0"
+references:
+  - type: unpublished
+    title: "О гипотезе о пробелах в спектре объёмов комбинаторных обменов с повторяющимися блоками"
+    authors:
+      - family-names: Blinkova
+        given-names: Alisa Vladimirovna
+    year: 2026
+    doi: "10.5281/zenodo.25166650"
+license: Apache-2.0
